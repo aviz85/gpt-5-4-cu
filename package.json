@@ -1,0 +1,17 @@
+{
+  "name": "gpt-5-4-cu",
+  "version": "1.0.0",
+  "description": "GPT-5.4 Computer Use harness via OpenAI Responses API",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run-all.js",
+    "test:navigate": "node tests/test-01-navigate.js",
+    "test:search": "node tests/test-02-search.js",
+    "test:form": "node tests/test-03-form.js"
+  },
+  "dependencies": {
+    "openai": "^6.27.0",
+    "playwright": "^1.58.2",
+    "dotenv": "^16.4.7"
+  }
+}
